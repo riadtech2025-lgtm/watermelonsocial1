@@ -1,2 +1,2 @@
-# watermelonsocial1
-WaterMelon Social1 Website
+# Watermelon Social
+Ready for Vercel+Supabase deployment.
